@@ -1,0 +1,47 @@
+/* Welcome container card */
+.welcome-container {
+    text-align: center;
+    padding: 60px 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 60px auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.welcome-container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-username {
+    color: #007bff;
+    text-transform: capitalize;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.welcome-container p {
+    color: #555;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.logout-button {
+    padding: 12px 25px;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}

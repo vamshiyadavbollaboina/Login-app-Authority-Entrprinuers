@@ -1,0 +1,89 @@
+/* Card container */
+.auth-card {
+    padding: 40px 30px;
+    border-radius: 12px;
+    width: 360px;
+    max-width: 90%;
+    background-color: #ffffff;
+    text-align: center;
+    margin: 60px auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.auth-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.auth-card h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.auth-input {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+    outline: none;
+}
+.register-button {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.register-button:hover {
+    background-color: #218838;
+    transform: scale(1.02);
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.success-message {
+    color: #28a745;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.helper-text {
+    font-size: 13px;
+    color: #666;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+.helper-text a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
