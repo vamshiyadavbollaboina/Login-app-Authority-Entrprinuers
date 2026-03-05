@@ -49,7 +49,6 @@ A complete full-stack authentication application featuring user registration, se
 ```bash
 git clone (https://github.com/vamshiyadavbollaboina/Login-app-Authority-Entrprinuers.git)
 cd LOGIN-APP
-
 ```
 
 ### 2. Backend Setup
@@ -59,7 +58,6 @@ cd LOGIN-APP
 ```text
 MONGO_URI=your_mongodb_connection_string
 PORT=5000
-
 ```
 
 
@@ -67,7 +65,6 @@ PORT=5000
 ```bash
 npm install
 node server.js
-
 ```
 
 
@@ -78,18 +75,13 @@ node server.js
 2. Create a `.env` file:
 ```text
 REACT_APP_API_URL=http://localhost:5000
-
 ```
-
 
 3. Install dependencies and start:
 ```bash
 npm install
 npm start
-
 ```
-
-
 
 ## 🛡️ API Endpoints
 
