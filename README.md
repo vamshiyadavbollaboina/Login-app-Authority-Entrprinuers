@@ -47,8 +47,8 @@ A complete full-stack authentication application featuring user registration, se
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-link>
-cd <project-folder>
+git clone (https://github.com/vamshiyadavbollaboina/Login-app-Authority-Entrprinuers.git)
+cd LOGIN-APP
 
 ```
 
